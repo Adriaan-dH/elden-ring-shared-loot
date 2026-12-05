@@ -2,7 +2,9 @@
 
 Shared Loot is a free, open-source companion mod for Seamless Co-op. It shares eligible world loot and shop purchases with connected players running the mod. Any player can collect and share.
 
-The current development build is experimental. Shop delivery, NPC dialogue buffering and player-dropped item filtering are still being tested in co-op.
+Download the latest build from [GitHub Releases](https://github.com/Adriaan-dH/elden-ring-shared-loot/releases).
+
+v0.5.0 has been tested in extended co-op play, including with a randomizer. Shared Loot is still early software, and further playtesting will help identify remaining issues.
 
 ## Install with Mod Engine 2
 

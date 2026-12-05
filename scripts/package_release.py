@@ -1,4 +1,4 @@
-"""Build the slim addon-only archive for the experimental GitHub release."""
+"""Build the slim addon-only archive for the GitHub release."""
 import argparse
 import configparser
 from pathlib import Path
@@ -6,7 +6,7 @@ import struct
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "0.5.0-test.5"
+VERSION = "0.5.0"
 
 
 def main():
@@ -32,7 +32,7 @@ def main():
     files = {
         "shared-loot/SharedLoot.dll": dll,
         "shared-loot/SharedLoot.ini": (ROOT / "packaging/SharedLoot.steam.ini").read_bytes(),
-        "shared-loot/README.md": (ROOT / "README.md").read_bytes(),
+        "shared-loot/README.md": (ROOT / "packaging/README.md").read_bytes(),
         "shared-loot/LICENSE.txt": notices,
     }
     args.output.mkdir(parents=True, exist_ok=True)
